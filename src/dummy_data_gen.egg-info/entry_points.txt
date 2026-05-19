@@ -1,0 +1,2 @@
+[console_scripts]
+dummy-data-gen = main:main

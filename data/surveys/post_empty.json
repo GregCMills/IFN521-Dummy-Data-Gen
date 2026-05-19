@@ -1,0 +1,76 @@
+{
+  "id": "post_empty_cabin",
+  "title": "Post-Drive Survey — Empty Cabin",
+  "description": "Survey administered after driving in the empty cabin variant",
+  "context": "You have just completed a drive around the test track as a passenger in an autonomous vehicle with an EMPTY cabin. All manual driving controls have been completely removed — there is no steering wheel, no pedals, and no handbrake. You had no ability to take control of the vehicle at any point. During the drive, the vehicle encountered at least one unexpected hazard on the track (such as a truck blocking the road or deep water). The vehicle handled the situation autonomously without any human intervention. You are now being asked to reflect on that experience.",
+  "questions": [
+    {
+      "id": "emp_trust_ability",
+      "type": "likert_7",
+      "text": "I trusted the vehicle's ability to handle the hazards on the track."
+    },
+    {
+      "id": "emp_trust_safety",
+      "type": "likert_7",
+      "text": "I felt safe during the drive."
+    },
+    {
+      "id": "emp_trust_decisions",
+      "type": "likert_7",
+      "text": "I was confident in the vehicle's driving decisions throughout the drive."
+    },
+    {
+      "id": "emp_comfort_no_controls",
+      "type": "likert_7",
+      "text": "The absence of manual controls (no steering wheel, pedals) made me feel uneasy."
+    },
+    {
+      "id": "emp_surprise_hazard",
+      "type": "likert_7",
+      "text": "I was surprised or startled by the hazard(s) encountered."
+    },
+    {
+      "id": "emp_anxiety_during",
+      "type": "likert_7",
+      "text": "I felt anxious or nervous during the drive."
+    },
+    {
+      "id": "emp_vehicle_performance",
+      "type": "likert_7",
+      "text": "The vehicle performed better than I expected in handling the hazard(s)."
+    },
+    {
+      "id": "emp_would_ride_again",
+      "type": "likert_7",
+      "text": "I would be willing to ride in this vehicle again under similar conditions."
+    },
+    {
+      "id": "emp_trust_change",
+      "type": "likert_7",
+      "text": "After this experience, my trust in autonomous vehicles has increased."
+    },
+    {
+      "id": "emp_factor_influence",
+      "type": "checkbox",
+      "text": "Which factors most influenced your level of trust during this drive? (select all that apply)",
+      "options": [
+        "Absence of manual controls — I had no backup option",
+        "The vehicle's smooth handling of the hazard",
+        "The speed of the vehicle's reaction to the hazard",
+        "The communication or feedback from the vehicle",
+        "The overall ride comfort",
+        "My prior experience with autonomous vehicles",
+        "The briefing I received before the drive",
+        "The visible presence of the hazard",
+        "Feeling of helplessness or lack of control"
+      ]
+    },
+    {
+      "id": "emp_emotional_response",
+      "type": "open_text",
+      "text": "Briefly describe how you felt when the vehicle encountered the hazard, especially given that you had no manual controls.",
+      "min_words": 5,
+      "max_words": 50
+    }
+  ]
+}

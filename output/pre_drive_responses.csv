@@ -1,0 +1,51 @@
+response_id,group,first_name,last_name,age,gender,ethnicity,education,occupation,country,openness,conscientiousness,extraversion,agreeableness,neuroticism,pre_drive__pre_exp,pre_drive__pre_trust_general,pre_drive__pre_trust_technology,pre_drive__pre_trust_hazards,pre_drive__pre_comfort_passenger,pre_drive__pre_concern_controls,pre_drive__pre_willingness,pre_drive__pre_hazard_anxiety,pre_drive__pre_expected_performance,pre_drive__pre_confidence_intervention
+1,a,Isabella,Lewis,42,Male,Asian,Trade/Vocational,Nurse,Australia,3.5,4.9,4.0,3.0,4.1,I have read about them but never been in one,3,4,2,3,6,3,6,4,3
+2,a,Marcus,Singh,18,Male,Asian,Bachelor,Retail Worker,Australia,2.3,3.9,2.9,3.8,3.1,I have read about them but never been in one,4,4,3,4,5,4,5,4,3
+3,a,Aisha,Chen,34,Female,Caucasian,Master,Chef,Australia,2.9,2.7,1.2,3.1,4.1,I have read about them but never been in one,3,3,2,2,7,3,6,3,2
+4,a,Noah,Anderson,56,Male,Caucasian,Doctorate,Designer,Australia,3.3,3.1,1.4,4.9,3.5,I have read about them but never been in one,4,4,3,4,6,5,5,4,3
+5,b,Chloe,Brown,65,Male,Caucasian,High School,Electrician,Australia,3.9,2.0,3.6,1.1,3.9,I have read about them but never been in one,2,3,2,2,7,3,6,3,2
+6,a,Noah,Brown,59,Female,Caucasian,High School,Retail Worker,Australia,2.2,3.4,2.1,4.2,4.0,I have read about them but never been in one,3,3,2,2,7,4,6,3,2
+7,a,Chloe,Anderson,40,Female,Caucasian,Bachelor,Consultant,Australia,1.4,1.7,1.7,1.7,1.4,I have read about them but never been in one,2,2,2,2,6,2,3,3,2
+8,b,Yuki,Lee,71,Non-binary,Caucasian,Bachelor,Retail Worker,Australia,2.3,4.5,4.5,1.6,2.1,I have read about them but never been in one,2,3,2,2,7,2,3,3,2
+9,b,Wei,Thomas,75,Female,Caucasian,Master,Lawyer,Australia,2.6,3.4,3.3,2.9,3.9,I have read about them but never been in one,3,3,2,3,7,4,6,3,2
+10,a,Priya,Jackson,30,Male,Hispanic,Bachelor,Data Analyst,Australia,3.1,3.6,1.2,3.6,4.4,I have read about them but never been in one,3,3,2,3,6,3,6,4,3
+11,a,Marcus,Lee,27,Male,Asian,High School,Healthcare Professional,Australia,2.1,2.0,1.3,2.9,2.5,I have read about them but never been in one,3,3,2,3,6,3,5,3,2
+12,a,Olivia,Silva,34,Male,Hispanic,High School,Marketing Manager,Australia,2.3,2.9,2.4,3.4,1.9,I have read about them but never been in one,4,4,3,4,5,5,3,4,3
+13,a,Daniel,Hall,38,Male,Middle Eastern,Bachelor,Sales Representative,Australia,1.7,3.0,1.2,3.6,3.4,I have read about them but never been in one,3,3,2,2,7,4,6,3,2
+14,b,Priya,Walker,70,Male,Asian,Bachelor,Student,Australia,1.3,2.4,1.2,2.1,2.9,I have read about them but never been in one,2,3,2,2,7,3,6,3,2
+15,b,Aisha,Smith,27,Female,Caucasian,Bachelor,Lawyer,Australia,2.1,3.4,3.9,1.6,3.4,I have read about them but never been in one,2,3,2,3,6,3,5,3,2
+16,b,Sofia,Patel,38,Male,Caucasian,High School,Sales Representative,Australia,1.8,3.3,3.9,1.2,2.4,I have read about them but never been in one,2,3,2,2,7,3,4,3,2
+17,b,Daniel,Tanaka,22,Male,Caucasian,High School,Marketing Manager,Australia,2.4,4.5,2.6,3.3,3.8,I have read about them but never been in one,3,3,2,3,6,4,6,4,3
+18,b,Chloe,Lewis,34,Male,Caucasian,High School,Consultant,Australia,4.3,2.8,4.3,2.7,4.9,I have read about them but never been in one,3,3,2,3,7,3,6,4,2
+19,a,Daniel,Kim,37,Male,Caucasian,Master,Civil Engineer,Australia,1.9,4.2,1.0,3.3,1.7,I have read about them but never been in one,4,4,3,4,6,5,3,4,3
+20,a,Fatima,Anderson,60,Male,Caucasian,Bachelor,Teacher,Australia,3.2,2.9,2.2,4.3,4.7,I have read about them but never been in one,3,3,2,3,7,3,6,4,2
+21,a,Ahmed,Garcia,46,Female,Caucasian,Trade/Vocational,Sales Representative,Australia,1.9,3.0,3.0,3.3,4.6,I have read about them but never been in one,2,3,2,2,7,3,7,3,2
+22,b,Marcus,Thomas,74,Male,Black,Trade/Vocational,Lawyer,Australia,4.7,1.8,3.7,3.2,4.5,I have read about them but never been in one,3,3,2,3,7,3,6,4,2
+23,a,Raj,Jones,37,Male,Asian,High School,Researcher,Australia,1.9,4.6,1.5,1.9,1.4,I have read about them but never been in one,4,5,4,4,5,5,2,5,4
+24,b,Carlos,Chen,26,Female,Caucasian,Doctorate,Social Worker,Australia,1.9,2.4,4.5,1.5,3.6,I have read about them but never been in one,2,3,2,2,7,3,6,3,2
+25,b,Ethan,Anderson,34,Male,Caucasian,Master,Researcher,Australia,1.3,2.2,2.0,2.2,1.9,I have read about them but never been in one,3,3,2,3,6,4,4,4,2
+26,b,Sofia,Müller,57,Non-binary,Caucasian,Master,Retail Worker,Australia,1.2,4.1,2.8,2.5,3.8,I have read about them but never been in one,3,3,2,3,6,3,6,4,3
+27,b,James,Williams,66,Male,Asian,Bachelor,Electrician,Australia,3.5,1.9,1.5,2.8,4.0,I have read about them but never been in one,3,3,2,2,7,3,6,3,2
+28,b,Hiroshi,Williams,36,Male,Black,Bachelor,Project Manager,Australia,1.9,3.9,3.2,5.0,2.0,I have read about them but never been in one,4,4,4,4,5,5,3,5,3
+29,b,Liam,Brown,20,Male,Asian,Master,Data Analyst,Australia,4.3,2.1,4.6,2.7,4.9,I have read about them but never been in one,3,4,2,3,7,3,7,4,2
+30,b,Chloe,Anderson,70,Male,Asian,Bachelor,Electrician,Australia,3.6,4.3,2.8,4.2,1.2,I have read about them but never been in one,5,5,4,5,5,6,2,5,4
+31,b,Lucas,Singh,38,Female,Caucasian,Doctorate,Healthcare Professional,Australia,4.5,1.1,1.7,3.7,3.1,I have read about them but never been in one,4,5,3,4,5,4,5,5,3
+32,b,Zara,Nguyen,26,Female,Caucasian,Master,Nurse,Australia,1.0,1.2,4.2,1.4,4.7,I have read about them but never been in one,2,2,1,2,7,2,7,2,1
+33,a,Lucas,Smith,24,Female,Asian,Doctorate,Consultant,Australia,4.8,1.8,2.6,3.3,4.9,I have read about them but never been in one,3,3,2,2,7,3,7,3,2
+34,b,Liam,Williams,35,Male,Asian,High School,Sales Representative,Australia,4.8,4.6,4.5,2.2,3.4,I have read about them but never been in one,4,4,3,4,6,4,5,4,3
+35,a,Liam,Clark,61,Male,Caucasian,Master,Electrician,Australia,1.7,3.4,3.4,4.4,4.4,I have read about them but never been in one,3,3,2,3,6,3,6,4,2
+36,b,Olivia,White,51,Male,Hispanic,High School,Student,Australia,3.2,4.6,4.4,2.2,1.1,I have read about them but never been in one,6,6,6,6,3,6,1,6,6
+37,a,Sarah,Jackson,69,Female,Black,Bachelor,Designer,Australia,2.4,1.4,3.6,3.5,3.3,I have read about them but never been in one,3,3,3,3,6,4,5,4,2
+38,a,Mei,Williams,40,Female,Asian,Doctorate,Teacher,Australia,4.8,1.3,1.6,3.9,1.9,I have read about them but never been in one,5,5,4,5,4,6,2,5,4
+39,b,Mei,Nguyen,40,Male,Caucasian,Doctorate,Designer,Australia,1.1,4.3,4.0,3.2,2.4,I have read about them but never been in one,4,4,3,4,6,5,3,4,3
+40,b,Lucas,Chen,65,Female,Caucasian,Bachelor,Nurse,Australia,4.3,1.5,2.9,4.3,3.0,I have read about them but never been in one,4,4,3,4,6,5,5,5,3
+41,a,Sofia,Martin,27,Male,Caucasian,Bachelor,Writer,Australia,2.4,3.3,3.2,3.2,3.3,I have read about them but never been in one,3,4,3,3,5,4,5,4,3
+42,b,Sofia,Chen,75,Male,Black,Master,Student,Australia,1.3,4.5,3.8,4.9,4.9,I have read about them but never been in one,3,3,2,3,7,3,7,4,2
+43,a,Hiroshi,Silva,71,Male,Asian,Master,Nurse,Australia,4.3,4.5,3.3,2.8,3.5,I have read about them but never been in one,3,4,3,3,6,4,5,4,3
+44,a,Priya,Hall,27,Female,Black,Bachelor,Retail Worker,Australia,4.7,4.0,4.8,4.9,4.7,I have read about them but never been in one,4,4,3,4,6,5,6,5,3
+45,a,Daniel,Thomas,61,Female,Asian,Master,Lawyer,Australia,2.0,4.4,1.5,2.8,2.1,I have read about them but never been in one,4,4,3,4,6,5,4,4,3
+46,a,Daniel,Johnson,51,Female,Caucasian,High School,Project Manager,Australia,2.9,1.1,3.8,4.4,2.1,I have read about them but never been in one,5,5,4,5,4,6,2,5,4
+47,a,Sarah,Nguyen,40,Female,Caucasian,Bachelor,Marketing Manager,Australia,3.0,1.5,2.0,2.5,4.4,I have read about them but never been in one,2,3,2,2,7,3,7,3,2
+48,b,Chloe,Garcia,22,Male,Caucasian,Master,Sales Representative,Australia,2.8,1.6,1.1,4.9,1.4,I have read about them but never been in one,5,5,4,5,4,6,2,5,4
+49,a,Sofia,Lewis,38,Female,Caucasian,Trade/Vocational,Accountant,Australia,1.6,1.3,3.5,4.4,4.1,I have read about them but never been in one,2,3,2,3,7,3,7,3,2
+50,b,Chloe,Smith,71,Male,Caucasian,Master,Electrician,Australia,2.7,3.1,4.0,4.8,3.3,I have read about them but never been in one,4,3,3,4,5,5,4,4,3

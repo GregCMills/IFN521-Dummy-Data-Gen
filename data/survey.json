@@ -1,0 +1,63 @@
+{
+  "title": "Customer Satisfaction Survey",
+  "description": "A survey about product satisfaction and usage habits",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "likert_5",
+      "text": "How satisfied are you with our product overall?"
+    },
+    {
+      "id": "q2",
+      "type": "likert_5",
+      "text": "How easy was it to get started with our product?"
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "text": "Which platform do you primarily use?",
+      "options": ["iOS", "Android", "Web", "Desktop"]
+    },
+    {
+      "id": "q4",
+      "type": "checkbox",
+      "text": "Which features do you use regularly? (select all that apply)",
+      "options": ["Dashboard", "Reports", "Notifications", "Integrations", "API"]
+    },
+    {
+      "id": "q5",
+      "type": "nps",
+      "text": "How likely are you to recommend our product to a friend or colleague?"
+    },
+    {
+      "id": "q6",
+      "type": "open_text",
+      "text": "What is the one thing we could improve about our product?",
+      "min_words": 5,
+      "max_words": 50
+    },
+    {
+      "id": "q7",
+      "type": "yes_no",
+      "text": "Have you contacted our support team before?"
+    },
+    {
+      "id": "q8",
+      "type": "rank",
+      "text": "Rank these factors by importance to you (most important first)",
+      "options": ["Price", "Ease of use", "Features", "Customer support", "Performance"]
+    },
+    {
+      "id": "q9",
+      "type": "integer",
+      "text": "How many hours per week do you use our product?",
+      "min": 0,
+      "max": 80
+    },
+    {
+      "id": "q10",
+      "type": "likert_7",
+      "text": "How well does our product meet your needs?"
+    }
+  ]
+}

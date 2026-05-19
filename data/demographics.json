@@ -1,0 +1,98 @@
+{
+  "first_name": {
+    "mode": "sample",
+    "values": [
+      "James", "Sarah", "Wei", "Priya", "Carlos", "Emma", "Liam", "Aisha",
+      "Hiroshi", "Fatima", "Marcus", "Chloe", "Raj", "Yuki", "Olivia",
+      "Daniel", "Mei", "Ahmed", "Sofia", "Lucas", "Ananya", "Noah",
+      "Zara", "Ethan", "Isabella"
+    ]
+  },
+  "last_name": {
+    "mode": "sample",
+    "values": [
+      "Smith", "Chen", "Patel", "Garcia", "Kim", "Johnson", "Williams",
+      "Nguyen", "Tanaka", "Brown", "Jones", "Müller", "Silva", "Singh",
+      "Anderson", "Thomas", "Jackson", "White", "Harris", "Martin",
+      "Lee", "Clark", "Lewis", "Walker", "Hall"
+    ]
+  },
+  "age": {
+    "mode": "random_int",
+    "min": 18,
+    "max": 75
+  },
+  "gender": {
+    "mode": "weighted_sample",
+    "values": {
+      "Male": 0.48,
+      "Female": 0.48,
+      "Non-binary": 0.04
+    }
+  },
+  "ethnicity": {
+    "mode": "weighted_sample",
+    "values": {
+      "Caucasian": 0.55,
+      "Asian": 0.20,
+      "Hispanic": 0.12,
+      "Black": 0.08,
+      "Middle Eastern": 0.03,
+      "Other": 0.02
+    }
+  },
+  "education": {
+    "mode": "weighted_sample",
+    "values": {
+      "High School": 0.25,
+      "Trade/Vocational": 0.10,
+      "Bachelor": 0.35,
+      "Master": 0.20,
+      "Doctorate": 0.10
+    }
+  },
+  "occupation": {
+    "mode": "sample",
+    "values": [
+      "Software Engineer", "Teacher", "Nurse", "Accountant", "Designer",
+      "Marketing Manager", "Sales Representative", "Data Analyst",
+      "Project Manager", "Consultant", "Student", "Retail Worker",
+      "Healthcare Professional", "Civil Engineer", "Writer", "Chef",
+      "Electrician", "Lawyer", "Social Worker", "Researcher"
+    ]
+  },
+  "country": {
+    "mode": "constant",
+    "value": "Australia"
+  },
+  "openness": {
+    "mode": "random_range",
+    "min": 1.0,
+    "max": 5.0,
+    "decimal_places": 1
+  },
+  "conscientiousness": {
+    "mode": "random_range",
+    "min": 1.0,
+    "max": 5.0,
+    "decimal_places": 1
+  },
+  "extraversion": {
+    "mode": "random_range",
+    "min": 1.0,
+    "max": 5.0,
+    "decimal_places": 1
+  },
+  "agreeableness": {
+    "mode": "random_range",
+    "min": 1.0,
+    "max": 5.0,
+    "decimal_places": 1
+  },
+  "neuroticism": {
+    "mode": "random_range",
+    "min": 1.0,
+    "max": 5.0,
+    "decimal_places": 1
+  }
+}

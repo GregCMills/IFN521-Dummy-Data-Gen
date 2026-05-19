@@ -1,0 +1,11 @@
+{
+  "model": "google/gemini-3-flash-preview",
+  "temperature": 1,
+  "max_retries": 3,
+  "concurrency": 10,
+  "count": 50,
+  "base_url": "https://openrouter.ai/api/v1",
+  "output_dir": "output",
+  "study": "data/study.json",
+  "demographics": "data/demographics.json"
+}

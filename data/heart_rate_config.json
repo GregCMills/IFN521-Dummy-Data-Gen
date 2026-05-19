@@ -1,0 +1,35 @@
+{
+  "duration_seconds": 120,
+  "sample_rate_hz": 1.0,
+  "noise_sigma": 2.0,
+  "rsa_amplitude": 4.0,
+  "rsa_freq_hz": 0.25,
+  "mayer_amplitude": 2.0,
+  "rise_rate": 0.3,
+  "decay_rate": 0.05,
+  "onset_delay": 2.0,
+  "resting_hr_male_mean": 71.0,
+  "resting_hr_female_mean": 73.0,
+  "resting_hr_nonbinary_mean": 72.0,
+  "resting_hr_std": 10.0,
+  "resting_hr_min": 50.0,
+  "resting_hr_max": 100.0,
+  "default_groups": {
+    "Group A": [
+      [
+        {"name": "Vehicle starts", "stress_amplitude": 8.0, "time_seconds": 5},
+        {"name": "Encounters hazard", "stress_amplitude": 20.0, "time_seconds": 40},
+        {"name": "Emergency braking", "stress_amplitude": 40.0, "time_seconds": 55},
+        {"name": "Hazard cleared", "stress_amplitude": 8.0, "time_seconds": 70}
+      ]
+    ],
+    "Group B": [
+      [
+        {"name": "Vehicle starts", "stress_amplitude": 8.0, "time_seconds": 5},
+        {"name": "Light traffic merge", "stress_amplitude": 10.0, "time_seconds": 25},
+        {"name": "Pedestrian crossing", "stress_amplitude": 25.0, "time_seconds": 50},
+        {"name": "Route complete", "stress_amplitude": 5.0, "time_seconds": 80}
+      ]
+    ]
+  }
+}

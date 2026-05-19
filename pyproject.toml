@@ -1,0 +1,22 @@
+[project]
+name = "dummy-data-gen"
+version = "0.1.0"
+description = "Generate dummy survey data using LLM roleplay with diverse personas"
+requires-python = ">=3.11"
+dependencies = [
+    "pydantic>=2.0",
+    "instructor>=1.0",
+    "openai>=1.0",
+    "python-dotenv>=1.0",
+    "rich>=13.0",
+    "nicegui>=2.0",
+]
+
+[project.optional-dependencies]
+analyze = [
+    "matplotlib>=3.8",
+    "pandas>=2.0",
+]
+
+[project.scripts]
+dummy-data-gen = "main:main"

@@ -1,0 +1,14 @@
+{
+  "title": "Autonomous Vehicle Trust Study",
+  "description": "A within-subjects study measuring trust in autonomous vehicles across two cabin variants (standard and empty) with unexpected hazard exposure",
+  "surveys": [
+    {"id": "pre_drive", "file": "surveys/pre_drive.json"},
+    {"id": "post_standard", "file": "surveys/post_standard.json"},
+    {"id": "post_empty", "file": "surveys/post_empty.json"}
+  ],
+  "sequences": {
+    "group_a": ["pre_drive", "post_standard", "post_empty"],
+    "group_b": ["pre_drive", "post_empty", "post_standard"]
+  },
+  "group_assignment": "random_half"
+}

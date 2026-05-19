@@ -1,0 +1,65 @@
+{
+  "id": "pre_drive",
+  "title": "Pre-Drive Survey",
+  "description": "Baseline survey administered before any test drives",
+  "context": "You have volunteered to participate in an autonomous vehicle research study. You will be driven around a test track as a passenger in a self-driving car. Before the drive, the researchers explain that the test track will contain unexpected hazards (for example, a truck blocking the road, deep water across the road, debris, or other obstacles) designed to test passenger reactions. You are given a list of possible hazards — which includes but is not limited to the actual hazards you may encounter — and you have consented to participate.",
+  "questions": [
+    {
+      "id": "pre_exp",
+      "type": "multiple_choice",
+      "text": "How would you describe your prior experience with autonomous or self-driving vehicles?",
+      "options": [
+        "No experience at all",
+        "I have read about them but never been in one",
+        "I have been a passenger in an autonomous vehicle once or twice",
+        "I have been a passenger in an autonomous vehicle several times",
+        "I use autonomous vehicles regularly"
+      ]
+    },
+    {
+      "id": "pre_trust_general",
+      "type": "likert_7",
+      "text": "In general, how much do you trust autonomous vehicles to operate safely?"
+    },
+    {
+      "id": "pre_trust_technology",
+      "type": "likert_7",
+      "text": "I believe the technology behind autonomous vehicles is reliable."
+    },
+    {
+      "id": "pre_trust_hazards",
+      "type": "likert_7",
+      "text": "I trust that an autonomous vehicle could handle unexpected road hazards safely."
+    },
+    {
+      "id": "pre_comfort_passenger",
+      "type": "likert_7",
+      "text": "I would feel comfortable being a passenger in an autonomous vehicle."
+    },
+    {
+      "id": "pre_concern_controls",
+      "type": "likert_7",
+      "text": "I would feel uneasy if the vehicle had no manual controls (no steering wheel, pedals, or handbrake)."
+    },
+    {
+      "id": "pre_willingness",
+      "type": "likert_7",
+      "text": "I am willing to let the autonomous vehicle handle all driving decisions during this study."
+    },
+    {
+      "id": "pre_hazard_anxiety",
+      "type": "likert_7",
+      "text": "Knowing there will be unexpected hazards on the track makes me anxious."
+    },
+    {
+      "id": "pre_expected_performance",
+      "type": "likert_7",
+      "text": "I expect the autonomous vehicle to perform well during this test."
+    },
+    {
+      "id": "pre_confidence_intervention",
+      "type": "likert_7",
+      "text": "I am confident the vehicle would not need human intervention to avoid hazards."
+    }
+  ]
+}
